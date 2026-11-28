@@ -247,6 +247,7 @@ table[data-ntt-resized="true"] {
 table[data-ntt-resized="true"] th,
 table[data-ntt-resized="true"] td {
   box-sizing: border-box !important;
+  white-space: normal !important;
   overflow-wrap: anywhere;
 }
 body[data-ntt-resizing="true"],
@@ -396,7 +397,7 @@ body[data-ntt-dragging-win="true"] * {
 }
 #${FLOAT_WIN_ID} td:first-child {
   font-weight: 600;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 /* 5. Toast 提示 */

@@ -1,6 +1,6 @@
 {
   "name": "paseo-native-table-tools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copy, sort, resize, and pop out Markdown tables in floating or transposed views without replacing native replies",
   "license": "MIT",
   "type": "module",
